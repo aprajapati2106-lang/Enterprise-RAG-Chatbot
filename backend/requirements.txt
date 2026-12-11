@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+python-multipart
+pydantic-settings
+python-dotenv
+pymysql
+cryptography
+pypdf
+pymupdf
+python-docx
+sentence-transformers
+chromadb
+google-genai
